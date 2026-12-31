@@ -93,7 +93,11 @@ dt { margin-bottom: 10px; font-size: 1.1875rem; font-weight: 700; }
 .job + .job { margin-top: 64px; padding-top: 48px; border-top: 1px solid var(--rule); }
 .job > header { align-self: start; position: sticky; top: 76px; color: var(--ink-soft); }
 .job > header h3 { color: var(--ink); font-size: 1.5rem; line-height: 1.2; font-weight: 800; }
-.title { margin-block: 6px; color: var(--ink); font-weight: 500; }
+.roles { padding: 0; list-style: none; }
+.roles > li { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 24px; padding-block: 10px; border-top: 1px solid var(--rule); }
+.roles span { color: var(--ink-soft); }
+.roles p, .roles ul { flex-basis: 100%; }
+.roles ul { list-style: disc; }
 .job > div > * + * { margin-top: 14px; }
 .job > div > .project { margin-top: 28px; padding: 24px 28px; background: var(--tint); border-radius: 6px; }
 .project + .project { margin-top: 16px !important; }
@@ -153,7 +157,7 @@ footer a { font-size: clamp(1.25rem, 5vw, 2.25rem); font-weight: 800; letter-spa
   .job + .job { margin-top: 3mm; padding-top: 2.5mm; }
   .job > header { position: static; margin-bottom: 2mm; break-after: avoid; }
   .job > header h3 { font-size: 13pt; }
-  .title { margin-block: 0; }
+  .roles > li { padding-block: 0; border: 0; break-inside: avoid; }
   .job > div > * + * { margin-top: 1.5mm; }
   .job > div > .project, .project + .project { margin-top: 2.6mm !important; padding: 0; background: none; }
   .project > * + * { margin-top: 1mm; }
