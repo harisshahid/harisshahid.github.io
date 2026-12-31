@@ -112,7 +112,7 @@ footer a { font-size: clamp(1.25rem, 5vw, 2.25rem); font-weight: 800; letter-spa
   .contact { margin-top: 2mm; gap: 0 5mm; }
   .contact a, .contact li:last-child { padding: 0; }
   main { max-width: none; padding: 0; }
-  main > section { padding-block: 2.6mm; }
+  main > section { padding-block: 2mm; }
   main > section:first-child { margin-top: 4mm; border-top: 1px solid var(--rule); }
   h2 { margin-bottom: 1.2mm; font-size: 13pt; break-after: avoid; }
   .skills { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3mm 8mm; }
@@ -121,7 +121,7 @@ footer a { font-size: clamp(1.25rem, 5vw, 2.25rem); font-weight: 800; letter-spa
   .skills li { padding: 0; }
   dt { margin-bottom: 1mm; font-size: 10.5pt; }
   .job { display: block; }
-  .job + .job { margin-top: 4mm; padding-top: 3.5mm; }
+  .job + .job { margin-top: 3mm; padding-top: 2.5mm; }
   .job > header { position: static; margin-bottom: 2mm; break-after: avoid; }
   .job > header h3 { font-size: 13pt; }
   .title { margin-block: 0; }
@@ -131,6 +131,6 @@ footer a { font-size: clamp(1.25rem, 5vw, 2.25rem); font-weight: 800; letter-spa
   h4 { font-size: 11pt; }
   h4 span { display: inline; margin-left: 2mm; font-size: 9.5pt; }
   .stack { font-size: 8.5pt; }
-  .rows li, .rows li:first-child { padding-block: .3mm; border: 0; }
+  .rows li, .rows li:first-child { padding-block: 0; border: 0; }
   .rows b { font-size: 9.2pt; }
 }
